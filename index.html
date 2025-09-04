@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3 id="demo"></h3>
+
+    <button onclick="ligtOn()">ON</button>
+    <button onclick="ligtOff()">OFF</button>
+
+    <script>
+        function ligtOff(){
+            document.getElementById("demo").innerHTML = "<img style= width:180px; src=https://m.media-amazon.com/images/I/31jOiu7n38L._UF894,1000_QL80_.jpg>"
+        }
+           function ligtOn(){
+            document.getElementById("demo").innerHTML = "<img style= width:180px; src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD8JpZaAMcyG8dnJnay_j9bGWM6EkHyJrijQ&s>"
+        }
+    </script>
+</body>
+</html>
